@@ -142,16 +142,6 @@
 
     <script>
         $(function() {
-            $(window).scroll(function() {
-                if ($(this).scrollTop() > 200) {
-                    $('.backToTopBtn').fadeIn();
-                } else {
-                    $('.backToTopBtn').fadeOut();
-                }
-            });
-        });
-
-        $(function() {
             $('.accordion-header').click(function() {
                 if ($(this).next('.accordion-content').is(':visible')) {
                     $(this).next('.accordion-content').slideUp();
